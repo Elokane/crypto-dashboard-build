@@ -1,2 +1,2 @@
-{ /* in-legs priced at the 2026-12-03 9:00 AM PT basis — quantities on the store’s measured paces where one exists, otherwise carried and revalued */
-  HYPE:7.65833e+08, UNI:0.00000e+00, PENDLE:3.41776e+05, RENDER:9.46032e+06, VVV:4.54001e+07, AERO:1.34403e+08, ETH:1.44516e+09, PUMP:2.53892e+08, JUP:0.00000e+00, AAVE:0.00000e+00, LIT:4.26184e+08, LINK:6.63484e+08, SOL:1.50073e+09 }
+{ /* in-legs priced at the 2026-12-04 9:00 AM PT basis — quantities on the store’s measured paces where one exists, otherwise carried and revalued */
+  HYPE:7.25832e+08, UNI:0.00000e+00, PENDLE:3.23557e+05, RENDER:8.89095e+06, VVV:4.43262e+07, AERO:1.27007e+08, ETH:1.39027e+09, PUMP:2.46186e+08, JUP:0.00000e+00, AAVE:0.00000e+00, LIT:4.04898e+08, LINK:6.39082e+08, SOL:1.40654e+09 }
